@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Sage Anchor Healthcare</title>
+<meta name="description" content="Sage Anchor Healthcare helps older adults, families, and caregivers navigate aging with confidence through caregiver education, training, and support.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="topbar"><div class="container"><span>Call us: <a href="tel:+14086346935">(408) 634-6935</a></span></div></div>
+<header class="site"><div class="container">
+<a class="brand" href="index.html" aria-label="Sage Anchor Healthcare home">
+<svg viewBox="0 0 24 24" fill="none" stroke="#7FD1C9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M12 7v14"/><path d="M5 13H3a9 9 0 0 0 18 0h-2"/><path d="M8 10h8"/></svg>
+<span>Sage Anchor Healthcare</span></a>
+<nav class="main" aria-label="Main">
+<a href="index.html" >Home</a>
+<a href="about.html" >About Us</a>
+<a href="services.html" >Services</a>
+<a href="contact.html" class="active">Contact</a>
+</nav></div></header>
+<main>
+<section class="page-head"><div class="container">
+<h1>Contact us</h1>
+<p>Reach out to ask a question or book a consultation. We look forward to hearing from you.</p>
+</div></section>
+
+<section><div class="container two-col">
+<div class="contact-box">
+<h2>Call us</h2>
+<p><a class="big" href="tel:+14086346935">(408) 634-6935</a></p>
+<p class="note">On a phone? Tap the number to call.</p>
+</div>
+<div>
+<h2>Send a message</h2>
+<form onsubmit="event.preventDefault(); document.getElementById('formnote').textContent='Thanks! Online messages are coming soon. For now, please call (408) 634-6935.';">
+<label for="name">Your name</label><input id="name" name="name" required>
+<label for="phone">Phone number</label><input id="phone" name="phone" type="tel">
+<label for="email">Email</label><input id="email" name="email" type="email">
+<label for="topic">How can we help?</label>
+<select id="topic" name="topic"><option>Older adult support</option><option>Family caregiver support</option><option>Caregiver training</option><option>Organizational or government services</option><option>Something else</option></select>
+<label for="msg">Message</label><textarea id="msg" name="message"></textarea>
+<button class="btn btn-primary" type="submit">Send message</button>
+<p id="formnote" class="note" style="margin-top:12px"></p>
+</form>
+</div>
+</div></section>
+</main>
+<footer class="site"><div class="container">
+<div class="cols">
+<div><h4>Sage Anchor Healthcare</h4><p style="max-width:340px;margin:0">Helping older adults, families, and caregivers navigate aging with confidence.</p></div>
+<div><h4>Explore</h4><a href="about.html">About Us</a><br><a href="services.html">Services</a><br><a href="contact.html">Contact</a></div>
+<div><h4>Get in touch</h4><a href="tel:+14086346935">(408) 634-6935</a></div>
+</div>
+<div class="small">&copy; 2026 Sage Anchor Healthcare. All rights reserved.</div>
+</div></footer>
+</body>
+</html>
